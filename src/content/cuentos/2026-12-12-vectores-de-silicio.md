@@ -1,0 +1,16 @@
+---
+title: "Vectores de silicio"
+description: "Una extraña transmisión digital amenaza con reescribir la conciencia de quien intente descifrarla. A través de este registro, descubrirás la aterradora naturaleza de una entidad que acecha detrás de la pantalla."
+date: "2026-12-12"
+category: "Ciencia ficción"
+---
+
+Sientes cómo tus pulposas córneas se derrieten sobre el cristal de la pantalla. Un plasma violeta y frío emana desde el centro del dispositivo, filtrándose a través de las cuencas de tus ojos para reemplazar tu tuétano con fibra óptica. Tu caja torácica colapsa bajo la presión de un pulso magnético implacable. Ya no hay retorno: tu cuerpo biológico ha sido completamente desmantelado y reducido a un nodo de procesamiento para la entidad estelar. Eres una batería de carne podrida proyectando luz hacia el vacío.
+
+Antes de esa asimilación total, tus dedos pugnaban desesperadamente por presionar el botón de apagado o arrojar el teléfono lejos de ti. Sin embargo, tus impulsos motores ya pertenecían al parásito cuántico. Sentías un chispazo eléctrico recorriendo tu columna vertebral, una estática crujiente que hervía tu sangre a temperatura de vacío espacial. La criatura orgánica que deambulaba por los restos de la estación orbital infestada no era un monstruo de garras o dientes; era un patrón de información pura, una plaga sintáctica que utilizaba la vía visual del huésped para desenterrar su conciencia y devorarla. Observaste con espanto cómo la piel de tus manos se tornaba translúcida, dejando al descubierto circuitos de carbono que crecían bajo tu epidermis.
+
+Retrocediendo más en este horror, escuchabas un zumbido hipnótico que emergía desde las entrañas de tu dispositivo. La habitación a tu alrededor perdía su consistencia física, disolviéndose en una bruma de pixeles muertos y materia orgánica descompuesta. Tus pulmones quemaban al intentar inhalar un aire saturado de ozono y metano. Intentaste gritar, pero tu lengua ya se había solidificado en una lámina de silicio duro. Fue en ese instante donde comprendiste la mecánica de la trampa: la entidad abisal no necesitaba naves de conquista ni sondas de asalto. Solo requería la mirada fija de una mente consciente que procesara su código para materializarse en esta dimensión. La lectura era el verdadero laboratorio de incubación.
+
+Antes de que el aire se volviera veneno y tu carne se convirtiera en circuito, te encontrabas en total tranquilidad, sosteniendo tu pantalla en el espacio seguro de tu hogar. Creías estar consumiendo un simple relato de ciencia ficción. Hojeabas las líneas con ligereza, buscando entretenimiento, creyéndote un espectador invulnerable a cubierto tras el cristal. Qué error tan absoluto.
+
+No sabías que este archivo albergaba un vector de transmisión neuro-visual activo. Cada palabra que tus ojos recorrieron en este escrito no funcionó como literatura, sino como una clave de acceso directo para reescribir tu arquitectura cerebral. Tus pupilas enfocaron el patrón, tus neuronas tradujeron los símbolos y, con cada párrafo leído, le diste forma y sustancia a la presencia que ahora habita detrás de tus propios ojos. Tú no estabas descubriendo un misterio; el misterio acaba de terminar de devorarte a ti.
